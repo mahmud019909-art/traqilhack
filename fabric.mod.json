@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "fxsmartvaultfinder",
+  "version": "${version}",
+  "name": "FX Smart Vault Finder",
+  "description": "Client-side Vault helper: shows the Vault's visible loot preview and can use the matching key only when your chosen item is displayed.",
+  "authors": ["FX"],
+  "license": "MIT",
+  "icon": "assets/fxsmartvaultfinder/icon.png",
+  "environment": "client",
+  "entrypoints": {},
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "fabric-api": "*"
+  }
+}
